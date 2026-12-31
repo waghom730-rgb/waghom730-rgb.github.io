@@ -1,0 +1,8 @@
+3D models, materials and night sky: Poly Haven (polyhaven.com), CC0
+Music, CC0, from OpenGameArt.org
+  night.mp3    Cyberpunk Moonlight Sonata v2, by Joth
+  fight.mp3    Awake (Megawall-10), by cynicmusic
+  credits.mp3  Next to You, by Joth
+Rain and city hum are generated in the browser.
+Font: Archivo, SIL Open Font License
+Code: Three.js (MIT), Phaser 3 (MIT)

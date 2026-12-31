@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Om Wagh, full stack developer</title>
+<meta name="description" content="Om Wagh, full stack developer and team leader in Nashik. Nine products on one street you can walk down, and a game you can play.">
+<meta property="og:title" content="Om Wagh, full stack developer"><meta property="og:description" content="Nine products on one street you can walk down, and a game you can play."><meta property="og:image" content="https://waghom730-rgb.github.io/img/poster.jpg">
+<link rel="icon" href="icon.png"><link rel="stylesheet" href="assets/font.css"><link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a class="sk" href="#work">Skip to the work</a>
+<header id="top"><a class="me" href="#home">Om Wagh</a><nav aria-label="Main"><a href="#work">Work</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a><a href="Om_Wagh_Resume.pdf">Resume</a></nav><button class="enter" type="button" data-city="explore">Enter the city</button></header>
+<main>
+<section id="home"><img src="img/poster.jpg" alt="A wet city street at dusk, with a lit sign at the far end that says Om Wagh" width="1920" height="1080" fetchpriority="high">
+ <div class="hero"><h1>Om Wagh</h1><p>I'm a full stack developer and team leader in Nashik. I build software that people use at work, and I put all of it on one street.</p>
+ <div class="row"><button class="b main" type="button" data-city="watch">Watch the film <span>2 min, with music</span></button><button class="b" type="button" data-city="explore">Explore it myself</button></div>
+ <a class="direct" href="#work">Hiring? Go straight to the work</a></div></section>
+<section id="work"><div class="wrap"><h2>Work</h2><p class="lead">Most of these are team products, built with the people I lead. Where I built something alone, it says so.</p></div><div id="list"></div></section>
+<section id="skills"><div class="wrap"><h2>What I work with</h2><p class="lead">Pick a tool to see which projects used it.</p><div class="stack"><div id="chips"></div><div id="used" aria-live="polite"></div></div></div></section>
+<section id="experience"><div class="wrap ex"><div><h2>Experience</h2></div><div><h3>Team leader and full stack developer</h3><p class="when">Bizunite Tech Ventures Pvt. Ltd., May 2025 to present</p>
+ <ul><li>Lead a team of 15 that ships web, mobile and desktop products.</li><li>Build React and Node.js modules, and the Flutter apps that share their APIs.</li><li>Release to the App Store and Play Store, and deploy servers with Docker.</li><li>Connect payments, WhatsApp, email, push notifications and AI services.</li></ul>
+ <h3>B.Sc. Computer Science</h3><p class="when">Savitribai Phule Pune University, 2026</p><h3>Certificates</h3><p class="when">Java, by Oracle. JavaScript.</p></div></div></section>
+<section id="contact"><div class="wrap"><h2>What should we build on your street?</h2><a class="mail" href="mailto:waghom730@gmail.com">waghom730@gmail.com</a><div class="row"><a class="b" href="https://www.linkedin.com/in/om-wagh-8628852bb">LinkedIn</a><a class="b" href="https://github.com/waghom730-rgb">GitHub</a><a class="b" href="Om_Wagh_Resume.pdf">Resume (PDF)</a></div></div></section>
+</main>
+<footer><div class="wrap">Built with Three.js. Scanned models, materials and sky from Poly Haven, music by Joth and cynicmusic, all CC0. Zaikora is my own game. Names and figures in the demos are made up.</div></footer>
+
+<div id="city" role="dialog" aria-modal="true" aria-label="The city" hidden>
+ <canvas id="c" tabindex="-1" aria-hidden="true"></canvas><div class="bar t"></div><div class="bar u"></div><div id="shade"></div>
+ <div id="load"><i id="spark"></i><p id="lt">Turning the lights on</p></div>
+ <div id="ctop"><button class="me" id="exit" type="button">Om Wagh</button><div class="seg" role="group" aria-label="Mode"><button type="button" id="mw">Watch</button><button type="button" id="me2">Explore</button></div><div class="r"><button type="button" id="snd" aria-pressed="true">Sound on</button><button type="button" id="out">Close</button></div></div>
+ <div id="cap" aria-live="polite"><h2></h2><p class="ln"></p><p class="tl"></p><div class="row"><button class="b main" id="try" type="button">Try it</button><button class="b" id="see" type="button">See the work</button></div></div>
+ <p id="hint"></p>
+ <nav id="dots" aria-label="Stops"></nav>
+ <aside id="side" hidden><div class="hd"><h2 id="sh" tabindex="-1"></h2><button type="button" id="sx">Close</button></div><div id="sb"></div></aside>
+ <div id="fin" hidden><p>That's my street.</p><h2>What should we build on yours?</h2><a class="mail" href="mailto:waghom730@gmail.com">waghom730@gmail.com</a><div class="row"><a class="b main" href="Om_Wagh_Resume.pdf">Resume</a><a class="b" href="https://www.linkedin.com/in/om-wagh-8628852bb">LinkedIn</a><a class="b" href="https://github.com/waghom730-rgb">GitHub</a><button class="b" type="button" id="again">Start again</button></div></div>
+ <div id="arena"><button class="b" id="skip" type="button">Skip the game</button><div id="res" hidden><h2 id="rt"></h2><p id="rp"></p><div class="row"><button class="b main" id="more" type="button">Fight again</button><button class="b" id="roll" type="button">Go up to the roof</button></div></div></div>
+</div>
+<script src="data.js"></script><script src="site.js"></script>
+</body>
+</html>
